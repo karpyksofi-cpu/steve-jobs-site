@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Стів Джобс — приклад успішного менеджера</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f5f5f7;
+color:#1d1d1f;
+line-height:1.7;
+}
+
+header{
+background:white;
+position:fixed;
+top:0;
+width:100%;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:35px;
+padding:20px;
+}
+
+nav a{
+text-decoration:none;
+color:#1d1d1f;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#0071e3;
+}
+
+section{
+padding:120px 10% 90px;
+}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:50px;
+min-height:100vh;
+}
+
+.hero-text{
+flex:1;
+}
+
+.hero-text h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero-text p{
+font-size:20px;
+color:#6e6e73;
+margin-bottom:30px;
+}
+
+.button{
+display:inline-block;
+background:#0071e3;
+color:white;
+padding:15px 30px;
+border-radius:40px;
+text-decoration:none;
+transition:0.3s;
+}
+
+.button:hover{
+background:#005fc0;
+}
+
+.hero img{
+width:380px;
+border-radius:30px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+h2{
+font-size:42px;
+margin-bottom:35px;
+text-align:center;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:25px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+margin-bottom:30px;
+}
+
+.timeline{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.year{
+background:white;
+padding:25px;
+border-left:6px solid #0071e3;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.item{
+background:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.item:hover{
+transform:translateY(-10px);
+}
+
+.quote{
+background:white;
+padding:35px;
+border-radius:25px;
+font-style:italic;
+font-size:20px;
+margin-bottom:25px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+iframe{
+width:100%;
+height:500px;
+border:none;
+border-radius:25px;
+}
+
+footer{
+background:#1d1d1f;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-text h1{
+font-size:45px;
+}
+
+.hero img{
+width:300px;
+}
+
+nav{
+flex-wrap:wrap;
+}
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<nav>
+<a href="#home">Головна</a>
+<a href="#bio">Біографія</a>
+<a href="#career">Кар'єра</a>
+<a href="#style">Стиль управління</a>
+<a href="#achievements">Досягнення</a>
+<a href="#quotes">Цитати</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-text">
+
+<h1>Стів Джобс</h1>
+
+<p>
+Один із найвідоміших підприємців та менеджерів сучасності,
+співзасновник компанії Apple та людина, яка змінила світ технологій.
+</p>
+
+<a class="button" href="#bio">
+Дізнатися більше
+</a>
+
+</div>
+<img src="https://womo.ua/wp-content/uploads/2025/02/20-cikavih-faktiv-pro-stiva-dzhobsa.jpg">
+
+</section>
+
+<section id="bio">
+
+<h2>Біографія</h2>
+
+<div class="card">
+
+<p><b>Повне ім'я:</b> Стівен Пол Джобс.</p><br>
+
+<p><b>Дата народження:</b> 24 лютого 1955 року.</p><br>
+
+<p>
+Стів Джобс народився в Сан-Франциско та був усиновлений
+Полом і Кларою Джобс.
+Навчався в Reed College, але залишив навчання після першого семестру.
+Працював у компанії Atari, а в 1976 році разом зі Стівом Возняком заснував Apple.
+</p><br>
+
+<p>
+Помер 5 жовтня 2011 року у віці 56 років.
+</p>
+
+</div>
+
+</section>
+
+
+<section id="career">
+
+<h2>Кар'єра</h2>
+
+<div class="timeline">
+
+<div class="year">
+<h3>1976 — Заснування Apple</h3>
+<p>
+Разом зі Стівом Возняком Стів Джобс створив компанію Apple.
+Перші комп'ютери збиралися у звичайному гаражі.
+</p>
+</div>
+
+<div class="year">
+<h3>1984 — Macintosh</h3>
+<p>
+Під керівництвом Джобса був створений Macintosh —
+один із перших персональних комп'ютерів із графічним інтерфейсом.
+</p>
+</div>
+
+<div class="year">
+<h3>1985 — NeXT</h3>
+<p>
+Після виходу з Apple Стів Джобс заснував компанію NeXT,
+яка займалася розробкою комп'ютерних систем.
+</p>
+</div>
+
+<div class="year">
+<h3>Pixar</h3>
+<p>
+Стів Джобс придбав анімаційну студію Pixar,
+яка стала однією з найуспішніших у світі.
+</p>
+</div>
+
+<div class="year">
+<h3>1997 — Повернення до Apple</h3>
+<p>
+Повернувшись до Apple, Джобс врятував компанію від кризи
+та перетворив її на одного зі світових лідерів.
+</p>
+</div>
+
+<div class="year">
+<h3>2007 — iPhone</h3>
+<p>
+Презентація першого iPhone стала однією з найважливіших подій
+в історії сучасних технологій.
+</p>
+</div>
+
+<div class="year">
+<h3>2010 — iPad</h3>
+<p>
+Apple представила планшет iPad, який започаткував нову категорію пристроїв.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="style">
+
+<h2>Стиль управління</h2>
+
+<div class="grid">
+
+<div class="item">
+<h3>Інноваційність</h3>
+<p>
+Стів Джобс постійно прагнув створювати нові продукти та технології.
+</p>
+</div>
+
+<div class="item">
+<h3>Увага до деталей</h3>
+<p>
+Він вимагав високої якості та досконалості в кожному продукті.
+</p>
+</div>
+
+<div class="item">
+<h3>Лідерство</h3>
+<p>
+Джобс умів надихати команду та вести її до великих цілей.
+</p>
+</div>
+
+<div class="item">
+<h3>Високі стандарти</h3>
+<p>
+Він очікував від працівників максимальної віддачі та професіоналізму.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="achievements">
+
+<h2>Досягнення</h2>
+
+<div class="grid">
+
+<div class="item">
+<h3>Apple</h3>
+<p>
+Співзасновник однієї з найдорожчих компаній світу.
+</p>
+</div>
+
+<div class="item">
+<h3>Pixar</h3>
+<p>
+Сприяв розвитку всесвітньо відомої анімаційної студії.
+</p>
+</div>
+
+<div class="item">
+<h3>Macintosh</h3>
+<p>
+Один із перших популярних персональних комп'ютерів.
+</p>
+</div>
+
+<div class="item">
+<h3>iPod</h3>
+<p>
+Змінив музичну індустрію та спосіб прослуховування музики.
+</p>
+</div>
+
+<div class="item">
+<h3>iPhone</h3>
+<p>
+Революційний смартфон, який змінив світ мобільних технологій.
+</p>
+</div>
+
+<div class="item">
+<h3>iPad</h3>
+<p>
+Створив новий ринок планшетних комп'ютерів.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="quotes">
+
+<h2>Цитати</h2>
+
+<div class="quote">
+«Інновації відрізняють лідера від послідовника».
+</div>
+
+<div class="quote">
+«Єдиний спосіб робити великі справи — любити те, що ти робиш».
+</div>
+
+<div class="quote">
+«Ваш час обмежений, тому не витрачайте його, живучи чужим життям».
+</div>
+
+<div class="quote">
+«Залишайтеся голодними. Залишайтеся нерозсудливо сміливими».
+</div>
+
+</section>
+
+<section>
+
+<h2>Відео</h2>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ptD0T-ZcF2M?si=EUtKIaHTSOiI5bdR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</section>
+
+
+<footer>
+
+<h3>Стів Джобс — приклад успішного менеджера</h3>
+
+<br>
+
+<p>
+Навчальний проєкт з інформатики
+</p>
+
+<br>
+
+<p>
+© 2026
+</p>
+
+</footer>
+
+<script>
+
+const elements = document.querySelectorAll(
+'.card, .item, .year, .quote'
+);
+
+const observer = new IntersectionObserver(entries => {
+
+entries.forEach(entry => {
+
+if(entry.isIntersecting){
+
+entry.target.style.opacity = "1";
+entry.target.style.transform = "translateY(0)";
+
+}
+
+});
+
+});
+
+elements.forEach(el => {
+
+el.style.opacity = "0";
+el.style.transform = "translateY(40px)";
+el.style.transition = "all 1s";
+
+observer.observe(el);
+
+});
+
+</script>
+
+</body>
+</html>
